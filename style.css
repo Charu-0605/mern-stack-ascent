@@ -1,0 +1,111 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: sans-serif;
+    background: linear-gradient(135deg, #6111c9, #ec1b0c);
+    color: white;
+    background-repeat: no-repeat;
+}
+
+.business-card{
+    width: 400px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 38px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.business-card:hover{
+    transform: translate(-10px, 0);
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.6);
+}
+.card-header{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #6F00ff, #00d4ff);
+}
+
+.profile-img{
+    flex-shrink: 0;
+    width: 100px;
+    height: 110px;
+    border-radius: 100px;
+    overflow: hidden;
+    border: 3px solid white;
+}
+
+.profile-img img{
+    width: 100%;
+    height: auto;
+}
+
+.info{
+    margin-left: 15px;
+}
+
+.info h1{
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.info p{
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin: 5px 0 0;
+}
+
+.card-details{
+    padding: 20px;
+}
+
+.contact p{
+    margin: 10px 0;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.contact i{
+    color: #00d4ff;
+    font-size: 1rem;
+}
+
+.divider{
+    width: 100%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 20px 0px;
+}
+
+.social-icons{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icons .icons{
+    font-size: 1.2rem;
+    color: #fff;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons .icons:hover{
+    color: #00d4ff;
+    transform: scale(1.2);
+}
+
+.bio{
+        font-size: 0.9rem;
+        margin-top: 8px;
+        line-height: 1.4;
+        color: rgba(255, 255, 255, 0.85);
+}
